@@ -1,0 +1,35 @@
+===== HOW TO UPLOAD TO GITHUB =====
+
+1. Go to: https://github.com/technovia7525/signcall-backend
+
+2. Click "Add file" → "Upload files"
+
+3. Click the "choose your files" link (NOT drag and drop)
+
+4. In the file browser, select ALL files in this folder:
+   - app (folder)
+   - main.py
+   - requirements.txt
+   - Procfile
+   - runtime.txt
+   - .gitignore
+   - README.md
+   - requirements-minimal.txt
+
+5. Click "Open"
+
+6. Add commit message: "Initial backend code"
+
+7. Click "Commit changes"
+
+===== ALTERNATIVE: Use GitHub CLI =====
+
+Open PowerShell in this folder and run:
+gh repo clone technovia7525/signcall-backend temp
+Copy all files to temp folder
+cd temp
+git add .
+git commit -m "Initial backend"
+git push
+
+================================
